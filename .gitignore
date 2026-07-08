@@ -1,0 +1,21 @@
+.idea
+/out
+META-INF
+.claude
+nul
+
+# Build artifacts
+*.jar
+*.exe
+/dist/
+
+# Launch4j config (local paths)
+launch4j-config.xml
+
+# JVM crash logs
+hs_err_pid*.log
+
+# Advanced Installer
+*.aip
+*-cache/
+*-SetupFiles/

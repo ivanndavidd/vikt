@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gdn.vikt.util.StringConstant?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/8.0.172-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gdn.vikt.controller.InputController">
+   <children>
+      <Label layoutX="57.0" layoutY="27.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="PORTS_LABEL_INPUT" />
+         </text>
+      </Label>
+      <Label layoutX="48.0" layoutY="163.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="BIT_RATE_LABEL_INPUT" />
+         </text>
+      </Label>
+      <Label layoutX="25.0" layoutY="202.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="DATA_BITS_LABEL_INPUT" />
+         </text>
+      </Label>
+      <Label layoutX="25.0" layoutY="242.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="STOP_BITS_LABEL_INPUT" />
+         </text>
+      </Label>
+      <Label layoutX="50.0" layoutY="280.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="PARITY_LABEL_INPUT" />
+         </text>
+      </Label>
+      <ChoiceBox fx:id="choicePort" layoutX="127.0" layoutY="28.0" prefHeight="25.0" prefWidth="200.0" />
+      <ChoiceBox fx:id="choiceBitsRate" layoutX="125.0" layoutY="164.0" prefHeight="25.0" prefWidth="90.0" />
+      <ChoiceBox fx:id="choiceDataBits" layoutX="125.0" layoutY="203.0" prefHeight="25.0" prefWidth="60.0" />
+      <ChoiceBox fx:id="choiceStopBits" layoutX="125.0" layoutY="243.0" prefHeight="25.0" prefWidth="60.0" />
+      <ChoiceBox fx:id="choiceParity" layoutX="125.0" layoutY="281.0" prefHeight="25.0" prefWidth="70.0" />
+      <Separator layoutX="371.0" orientation="VERTICAL" prefHeight="400.0" prefWidth="21.0" />
+      <Separator layoutX="270.0" layoutY="157.0" orientation="VERTICAL" prefHeight="157.0" prefWidth="21.0" />
+      <Button fx:id="setDefaultButton" layoutX="290.0" layoutY="223.0" mnemonicParsing="false" onAction="#setDefaultAction">
+         <font>
+            <Font name="System Bold" />
+         </font>
+         <text>
+            <StringConstant fx:constant="SET_DEFAULTS" />
+         </text>
+      </Button>
+      <Button fx:id="saveUpdateButton" layoutX="402.0" layoutY="28.0" mnemonicParsing="false" onAction="#saveUpdateAction">
+         <font>
+            <Font name="System Bold" />
+         </font>
+         <text>
+            <StringConstant fx:constant="SAVE_UPDATE" />
+         </text>
+      </Button>
+      <Button fx:id="refreshPortButton" layoutX="129.0" layoutY="67.0" mnemonicParsing="false" onAction="#refreshPortAction">
+         <font>
+            <Font name="System Bold" />
+         </font>
+         <text>
+            <StringConstant fx:constant="REFRESH_PORT" />
+         </text>
+      </Button>
+      <Label layoutX="118.0" layoutY="120.0">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+         <text>
+            <StringConstant fx:constant="DEVICE_SETTINGS" />
+         </text>
+      </Label>
+   </children>
+</AnchorPane>

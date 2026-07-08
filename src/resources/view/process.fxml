@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<?import com.gdn.vikt.util.StringConstant?>
+<AnchorPane prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/8.0.172-ea"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gdn.vikt.controller.ProcessController">
+    <children>
+        <Label layoutX="27.0" layoutY="27.0">
+            <font>
+                <Font size="18.0" />
+            </font>
+            <text>
+                <StringConstant fx:constant="INTERVAL_LABEL_PROCESS" />
+            </text>
+        </Label>
+        <Separator layoutX="371.0" orientation="VERTICAL" prefHeight="400.0" prefWidth="21.0" />
+        <Button fx:id="saveUpdateButton" layoutX="402.0" layoutY="28.0" mnemonicParsing="false"
+                onAction="#saveUpdateAction" >
+            <font>
+                <Font name="System Bold" />
+            </font>
+            <text>
+                <StringConstant fx:constant="SAVE_UPDATE" />
+            </text>
+        </Button>
+      <Label layoutX="59.0" layoutY="63.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="REPETITION_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <Label layoutX="67.0" layoutY="102.0" >
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="ROUND_TO_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <Label layoutX="37.0" layoutY="142.0" >
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="ROUND_MODE_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <ChoiceBox fx:id="choiceRoundMode" layoutX="161.0" layoutY="143.0" prefHeight="25.0" prefWidth="110.0" />
+      <Label layoutX="250.0" layoutY="27.0" >
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="UNIT_TIME_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <Label layoutX="211.0" layoutY="63.0" >
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="UNIT_REPETITION_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <Label layoutX="204.0" layoutY="102.0" >
+         <font>
+            <Font size="18.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="DECIMAL_PLACE_LABEL_PROCESS" />
+          </text>
+      </Label>
+      <TextField fx:id="fieldInterval" layoutX="160.0" layoutY="28.0" prefHeight="25.0" prefWidth="87.0" />
+      <TextField fx:id="fieldRepetition" layoutX="160.0" layoutY="64.0" prefHeight="25.0" prefWidth="47.0" />
+      <TextField fx:id="fieldDecimalPlace" layoutX="160.0" layoutY="103.0" prefHeight="25.0" prefWidth="35.0" />
+
+    </children>
+</AnchorPane>

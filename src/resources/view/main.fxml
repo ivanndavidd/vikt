@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gdn.vikt.util.StringConstant?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/8.0.172-ea"
+          xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gdn.vikt.controller.MainController">
+   <columnConstraints>
+       <ColumnConstraints />
+       <ColumnConstraints />
+   </columnConstraints>
+   <rowConstraints>
+       <RowConstraints />
+       <RowConstraints />
+   </rowConstraints>
+   <children>
+       <TabPane fx:id="tabMenu" prefHeight="400.0" prefWidth="510.0" GridPane.columnIndex="1"
+                tabClosingPolicy="UNAVAILABLE">
+           <tabs>
+               <Tab fx:id="tabStartStop">
+                   <text>
+                       <StringConstant fx:constant="START_STOP" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="371.0" prefWidth="528.0" />
+                       <fx:include fx:id="startStop" source="start-stop.fxml"/>
+                   </content>
+               </Tab>
+               <Tab fx:id="tabInput">
+                   <text>
+                       <StringConstant fx:constant="INPUT" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                       <fx:include fx:id="input" source="input.fxml"/>
+                   </content>
+               </Tab>
+               <Tab fx:id="tabProcess">
+                   <text>
+                       <StringConstant fx:constant="PROCESS" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                       <fx:include fx:id="process" source="process.fxml"/>
+                   </content>
+               </Tab>
+               <Tab fx:id="tabOutput">
+                   <text>
+                       <StringConstant fx:constant="OUTPUT" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                       <fx:include fx:id="output" source="output.fxml"/>
+                   </content>
+               </Tab>
+               <Tab fx:id="tabEventLog">
+                   <text>
+                       <StringConstant fx:constant="EVENT_LOG" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                       <fx:include fx:id="eventLog" source="event-log.fxml"/>
+                   </content>
+               </Tab>
+               <Tab fx:id="tabAbout">
+                   <text>
+                       <StringConstant fx:constant="ABOUT" />
+                   </text>
+                   <content>
+                       <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                       <fx:include fx:id="about" source="about.fxml"/>
+                   </content>
+               </Tab>
+           </tabs>
+       </TabPane>
+       <Pane prefHeight="37.0" prefWidth="500.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+           <children>
+               <Label alignment="CENTER" prefHeight="20.0" prefWidth="500.0">
+                   <text>
+                       <StringConstant fx:constant="COPYRIGHT_BLIBLI" />
+                   </text>
+               </Label>
+           </children>
+       </Pane>
+   </children>
+</GridPane>

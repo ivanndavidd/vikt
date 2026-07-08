@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gdn.vikt.util.StringConstant?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/8.0.172-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gdn.vikt.controller.OutputController">
+    <children>
+        <Label layoutX="27.0" layoutY="27.0">
+            <font>
+                <Font size="18.0" />
+            </font>
+            <text>
+                <StringConstant fx:constant="TEMPLATE_LABEL_OUTPUT" />
+            </text>
+        </Label>
+        <Separator layoutX="371.0" orientation="VERTICAL" prefHeight="400.0" prefWidth="21.0" />
+        <Button fx:id="saveUpdateButton" layoutX="402.0" layoutY="28.0" mnemonicParsing="false" onAction="#saveUpdateAction">
+            <font>
+                <Font name="System Bold" />
+            </font>
+            <text>
+                <StringConstant fx:constant="SAVE_UPDATE" />
+            </text>
+        </Button>
+        <TextField fx:id="fieldOutputTemplate" layoutX="27.0" layoutY="53.0" prefHeight="25.0" prefWidth="331.0" />
+        <Label layoutX="27.0" layoutY="78.0" textFill="grey">
+            <font>
+                <Font size="12.0" />
+            </font>
+            <text>
+                <StringConstant fx:constant="INFO_LABEL_OUTPUT" />
+            </text>
+        </Label>
+      <CheckBox fx:id="checkBoxDebug" layoutX="27.0" layoutY="110.0" mnemonicParsing="false">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+          <text>
+              <StringConstant fx:constant="DEBUG_MODE_OUTPUT" />
+          </text>
+      </CheckBox>
+    </children>
+</AnchorPane>
